@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>دعاء للمتوفى</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="dark-btn" onclick="toggleDark()">🌙</button>
+
+  <div class="container">
+    <div class="card fade-in">
+
+      <h1>دعاء للمتوفى</h1>
+      <h2>المرحوم: <span>ام يحيي مرسي</span></h2>
+
+
+      <p>
+        اللهم اغفر لها وارحمها،  
+        وعافها واعفُ عنها،  
+        وأكرم نزلها، ووسع مدخلها،  
+        واغسلها بالماء والثلج والبرد.
+      </p>
+
+      <p>
+        اللهم اجعل قبرها روضةً من رياض الجنة،  
+        ولا تجعلها حفرةً من حفر النار،  
+        ونوّر قبرها، وآنس وحشته،  
+        وثبتها عند السؤال.
+      </p>
+
+      <p>
+        اللهم اجعل ما أصابها كفارةً لها،  
+        وارفع درجتها في المهديين،  
+        واجمعنا بها في جنات النعيم.
+      </p>
+<div class="azkar">
+  <h3>الأذكار</h3>
+
+  <div class="zikr">
+    <span>سبحان الله</span>
+    <button onclick="countZikr('subhan')">+</button>
+    <strong id="subhan">0</strong>
+  </div>
+
+  <div class="zikr">
+    <span>الحمد لله</span>
+    <button onclick="countZikr('hamd')">+</button>
+    <strong id="hamd">0</strong>
+  </div>
+
+  <div class="zikr">
+    <span>أستغفر الله</span>
+    <button onclick="countZikr('istighfar')">+</button>
+    <strong id="istighfar">0</strong>
+  </div>
+
+  <div class="zikr">
+    <span>لا حول ولا قوة إلا بالله</span>
+    <button onclick="countZikr('hawla')">+</button>
+    <strong id="hawla">0</strong>
+  </div>
+</div>
+
+      <div class="counter">
+        عدد مرات الدعاء: <span id="count">0</span>
+      </div>
+
+      <div class="actions">
+        <button onclick="increaseCounter()">🤲 دعوت له</button>
+        <button onclick="shareDua()">🔗 شارك الأجر</button>
+      </div>
+
+      <footer>
+        صدقة جارية — لا تنسوه من الدعاء
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
